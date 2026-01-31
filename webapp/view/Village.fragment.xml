@@ -1,0 +1,17 @@
+<core:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+
+    <SelectDialog
+        title="Select Village"
+        items="{/villages}"
+        confirm="onVillageSelect"
+        cancel="onVillageCancel">
+
+        <StandardListItem
+            title="{name}"
+            description="{code}" />
+
+    </SelectDialog>
+
+</core:FragmentDefinition>

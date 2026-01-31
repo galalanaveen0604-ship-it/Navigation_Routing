@@ -1,0 +1,64 @@
+<mvc:View controllerName="com.nav.navigation.controller.Createrecords"
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m">
+  <!-- xmlns:form="sap.ui.layout.form"> -->
+
+  <Page id="Createpage" title=" Create Records">
+
+   <!-- <headerContent>
+            <Button text="Add Record"/>
+        </headerContent> -->
+
+        <content>
+
+            <Table noDataText="No Records Exist" items="{sModel>/Students}" >
+
+                <columns>
+                    <Column>
+                    <Text text="Student ID"/>
+                    </Column>
+                     <Column>
+                        <Text text="Student Name"/>
+                    </Column>
+                     <Column>
+                        <Text text="Student Branch"/>
+                    </Column>
+                     <Column>
+                        <Text text="Student Location"/>
+                    </Column>
+                     <Column>
+                        <Text text="Student Marks"/>
+                    </Column>
+                    <Column>
+                        <Text text="Merit"/>
+                    </Column>
+                </columns>
+
+                <items>
+                <ColumnListItem type="Navigation" >
+                <cells>
+                <Text text="{sModel>StudId}"/>
+                   <Text text="{sModel>Name}"/>
+                      <Text text="{sModel>Branch}"/>
+                         <Text text="{sModel>Location}"/>
+                            <Text text="{sModel>Marks}"/>
+                               <Text text="{sModel>Merit}"/>
+                </cells>
+                </ColumnListItem>
+                </items>
+
+            </Table>
+
+        </content>
+
+   <footer>
+    <Bar>
+      <contentRight>
+        <Button text="Next" press="onNext"/>
+      </contentRight>
+    </Bar>
+  </footer>
+
+</Page>
+
+</mvc:View>

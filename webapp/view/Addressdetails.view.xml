@@ -1,0 +1,41 @@
+<mvc:View controllerName="com.nav.navigation.controller.Addressdetails"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:core="sap.ui.core"
+    xmlns:form="sap.ui.layout.form"
+    xmlns="sap.m">
+    <Page id="Addresspage" title="Address Details" navButtonPress="onNavBack" showNavButton="true">
+        <content>
+            <Panel id="_IDGenPanel1" expandable="true" headerText="Address Details">
+                <form:SimpleForm id="_IDGenSimpleForm1" backgroundDesign="Solid" editable="true">
+                    <Label id="_idLabelCountry1" text="House Number"/>
+                    <Input id="_idinputcountry1" required="true"/>
+                    <Label id="_idLabelEmployeeId1" text="Village" required="true"/>
+                    <Input id="_IDGenEmployeeId1" showValueHelp="true" valueHelpRequest="onVillageHelp"/>
+                    <Label id="_idLabelEmployeeRole1" text="District/City"/>
+                    <ComboBox id="_IDGenComboBoxState12">
+                        <items>
+                            <core:Item id="_IDGenItemstate134" key="VSKP" text="Visakhapatnam"/>
+                            <core:Item id="_IDGenItemstate235" key="SKLM" text="Srikakulam"/>
+                            <core:Item id="_IDGenItemstate236" key="KNGR" text="Karimnagar"/>
+                            <core:Item id="_IDGenItemstate237" key="SKLM" text="Hyderabad"/>
+                        </items>
+                    </ComboBox>
+                    <Label id="_idLabelstate1" text="State"/>
+                    <ComboBox id="_IDGenComboBoxState1">
+                        <items>
+                            <core:Item id="_IDGenItemstate13" key="AP" text="Andhra Pradesh"/>
+                            <core:Item id="_IDGenItemstate23" key="TS" text="Telangana"/>
+                        </items>
+                    </ComboBox>
+                </form:SimpleForm>
+            </Panel>
+            </content>
+            <footer>
+    <Bar>
+      <contentRight>
+        <Button text="Next" press="onNext"/>
+      </contentRight>
+    </Bar>
+  </footer>
+</Page>
+</mvc:View>

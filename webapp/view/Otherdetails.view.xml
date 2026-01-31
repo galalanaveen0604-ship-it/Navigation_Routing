@@ -1,0 +1,46 @@
+<mvc:View controllerName="com.nav.navigation.controller.Otherdetails"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:core="sap.ui.core"
+    xmlns:form="sap.ui.layout.form"
+    xmlns="sap.m">
+    <Page id="Otherpage" title="Other Details" navButtonPress="onNavClick" showNavButton="true">
+    <content>
+<Panel id="_IDGenPanel2" expandable="true" headerText="Other details">
+            <IconTabBar id="_IDGenIconTabBar">
+                <items>
+                    <IconTabFilter id="_IDGenIconTabFilter" icon="sap-icon://e-care" text="Health Details">
+                        <content>
+                            <form:SimpleForm id="_IDGenSimpleForm12" backgroundDesign="Solid" editable="true">
+                                <Label id="_idLabelCountry10" text="Age"/>
+                                <Input id="_idinputcountry10" required="true"/>
+                                <Label id="_idLabelEmployeeId10" text="Blood Group" required="true"/>
+                                <ComboBox id="_IDGenComboBoxState120">
+                                    <items>
+                                        <core:Item id="_IDGenItemstate1340" key="O+" text="O Positive"/>
+                                        <core:Item id="_IDGenItemstate2350" key="O-" text="O Negative"/>
+                                        <core:Item id="_IDGenItemstate2360" key="B+" text="B Positive"/>
+                                        <core:Item id="_IDGenItemstate2370" key="B-" text="B Negative"/>
+                                        <core:Item id="_IDGenItemstate23701" key="A+" text="A Positivee"/>
+                                        <core:Item id="_IDGenItemstate23702" key="A-" text="A Negative"/>
+                                    </items>
+                                </ComboBox>
+                                <Label id="_idLabelEmployeeRole10" text="Health Issue(if any)"/>
+                                <Input id="_IDGenInput"/>
+                                <CheckBox text="I here by declare that above information is correct"/>                        
+                               <!-- / </CheckBox> -->
+                            </form:SimpleForm>
+                        </content>
+                    </IconTabFilter>
+                </items>
+            </IconTabBar>
+              </Panel>
+        </content>
+        <footer>
+    <Bar>
+      <contentRight>
+        <Button text="Save" press="onSave"/>
+      </contentRight>
+    </Bar>
+  </footer>
+</Page>
+</mvc:View>
